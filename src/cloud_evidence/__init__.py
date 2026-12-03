@@ -1,0 +1,1 @@
+"""CloudEvidence: Web research engine with strict source grounding and citations."""
